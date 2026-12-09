@@ -1,5 +1,5 @@
 # Project Title
-##Searching and Sorting Performance Analyzer
+## Searching and Sorting Performance Analyzer
 # Description
 The application tests different searching and sorting algorithms,
 recording how long each algorithm takes on the same data.
