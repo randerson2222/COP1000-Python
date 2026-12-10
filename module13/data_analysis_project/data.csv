@@ -1,0 +1,11 @@
+AlbumArtist,AlbumName,ReleaseDate,UKCertSales,USCertSales,USCertStatus,USCertStatusMultiplier
+The Beatles,Sgt. Pepper's Lonely Hearts Club Band,1967-05-26,5400000,11000000,Platinum,11
+The Beatles,The Beatles (The White Album),1968-11-22,600000,12000000,Platinum,24
+The Beatles,Abbey Road,1969-09-26,2400000,12000000,Platinum,12
+The Beatles,Let It Be,1970-05-08,300000,4000000,Platinum,4
+The Rolling Stones,Their Satanic Majesties Request,1967-12-08,60000,500000,Gold,1
+The Rolling Stones,Beggars Banquet,1968-12-06,100000,1000000,Platinum,1
+The Rolling Stones,Let It Bleed,1969-11-28,300000,2000000,Platinum,2
+The Rolling Stones,Sticky Fingers,1971-04-23,300000,3000000,Platinum,3
+The Rolling Stones,Exile on Main St.,1972-05-12,300000,1000000,Platinum,1
+The Rolling Stones,Goats Head Soup,1973-08-31,100000,3000000,Platinum,3
